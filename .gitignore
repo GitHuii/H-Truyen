@@ -1,0 +1,70 @@
+# =========================================================================
+# H-Truyen .gitignore Configuration
+# (Covers both .NET Backend and Node.js/Vue 3 Frontend)
+# =========================================================================
+
+# -------------------------------------------------------------------------
+# 1. Node.js & Vite Frontend
+# -------------------------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+
+# -------------------------------------------------------------------------
+# 2. .NET Core Backend (Visual Studio & Rider)
+# -------------------------------------------------------------------------
+# Build outputs (exclude all bin/obj directories)
+**/bin/
+**/obj/
+
+# Visual Studio temporary files and user-specific configurations
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+*.rsuser
+*.suo
+*.userprefs
+
+# Mono class library database
+*.mdb
+*.mdb.msym
+
+# StyleCop history
+StyleCop.Cache
+
+# Backup and temporary files
+*~
+*.tmp
+*.bak
+*.swp
+
+# Local Database files (SQL Server LocalDB)
+# Note: Keep database migrations in code, but ignore local MDF/LDF database instances
+*.mdf
+*.ldf
+
+# -------------------------------------------------------------------------
+# 3. OS & System Files
+# -------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
